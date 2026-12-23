@@ -1,0 +1,21 @@
+@font-face{font-family:Baloo;src:url(Baloo2.ttf);font-weight:400 800;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#FFF8EC;color:#14204A;font:500 19px/1.55 Baloo,ui-rounded,system-ui,sans-serif}
+header{background:#FFE9B0;padding:28px 24px 40px;text-align:center;border-radius:0 0 44px 44px}
+header img{width:min(220px,50vw);height:auto;display:block;margin:0 auto}
+nav{display:flex;gap:8px;justify-content:center;margin-bottom:20px}
+nav a{padding:10px 20px;border-radius:99px;text-decoration:none;font-weight:700}
+nav a[aria-current]{background:#14204A;color:#FFF8EC}
+h1{font-size:clamp(38px,9vw,58px);line-height:1.05;margin:12px 0 8px;font-weight:800;text-wrap:balance}
+header p{margin:0 auto;max-width:34ch}
+main{max-width:680px;margin:0 auto;padding:36px 24px 24px}
+h2{font-size:27px;line-height:1.2;margin:36px 0 6px;font-weight:800}
+h2:first-child{margin-top:0}
+p{margin:0 0 12px}
+a{color:inherit}
+details{background:#FBE6C4;border-radius:24px;margin:10px 0;padding:0 22px}
+summary{cursor:pointer;font-weight:700;padding:16px 0;font-size:20px}
+details p{padding-bottom:10px}
+.button{display:inline-block;background:#14204A;color:#FFF8EC;padding:14px 28px;border-radius:99px;font-weight:700;text-decoration:none;margin:6px 0 10px}
+:focus-visible{outline:3px solid #D9601A;outline-offset:3px}
+footer{max-width:680px;margin:0 auto;padding:12px 24px 48px;font-size:16px}
